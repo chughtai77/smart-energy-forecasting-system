@@ -478,7 +478,6 @@ energy-consumption-forecasting/
 │
 ├── dashboard/
 │   ├── app.py
-│   ├── app2.py
 │   └── styles.css
 │
 ├── data/
